@@ -1,7 +1,6 @@
 <!-- Parte superior da página -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=4079a8&height=120&section=header"/>
 
----
 <div align="center">
   
 ## Conta secundária @larialbu foi suspensa 
@@ -86,9 +85,6 @@
 <div align="center"> 
    <img height="180em" src="https://github-profile-trophy.vercel.app/?username=larissaalbuquerquedev&theme=onedark&no-frame=true&no-bg=true&margin-w=15"/>
 </div>
-
-
----
 
 <!-- Parte inferior da página -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=4079a8&height=120&section=footer"/>
